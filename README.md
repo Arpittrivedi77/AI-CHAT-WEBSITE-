@@ -1,12 +1,78 @@
-# React + Vite
+🚀 AI Chat Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern AI-powered chat application built using React (Vite) and Google Gemini API, providing fast, accurate, and conversational AI responses in real time.
 
-Currently, two official plugins are available:
+📌 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🤖 AI-powered chat using Google Gemini
 
-## Expanding the ESLint configuration
+⚡ Fast UI built with React + Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🔐 Secure API key handling using environment variables
+
+🧠 Intelligent response generation
+
+📱 Responsive and user-friendly interface
+
+🛠️ Tech Stack
+
+Frontend: React (Vite), JavaScript, CSS
+
+AI API: Google Gemini (gemini-2.5-flash)
+
+Environment Management: .env
+
+Version Control: Git & GitHub
+
+⚙️ Setup Instructions
+
+Follow these steps to run the project locally:
+
+1️⃣ Clone the repository
+git clone https://github.com/Arpittrivedi77/AI-CHAT-WEBSITE-.git
+
+cd gemini-ai-chat
+
+2️⃣ Install dependencies
+npm install
+
+3️⃣ Configure API Key
+
+Create a .env file in the root directory:
+
+VITE_GEMINI_API_KEY=your_google_gemini_api_key
+
+
+(You can get your key from: https://ai.google.dev
+)
+
+4️⃣ Run the application
+npm run dev
+
+
+Open in browser:
+
+http://localhost:5173
+
+🧪 Example
+
+Type any message and the Gemini AI will respond intelligently in real time.
+
+🔐 Security Note
+
+The API key is stored in .env and is ignored by Git to prevent leaks.
+
+📈 Future Enhancements
+
+Add user authentication
+
+Save chat history
+
+Add streaming responses
+
+Deploy on Vercel or Netlify
+
+👨‍💻 Author
+
+Arpit Trivedi
+MCA Student | Full Stack Developer | AI Enthusiast
